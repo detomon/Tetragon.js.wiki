@@ -47,13 +47,13 @@ The default scale vector. This option is ignored if the [`transform`](#transform
 
 **`autoSetHeight`**
 
-If set to `true`, the canvas element's height is updated via CSS automatically on window resize to keep the ratio. This is not necessary on modern browsers (as usual, this includes `all` except IE < 11), as this also can be achieved with CSS by setting `style="width: 100%" height: auto"` on the canvas element. Default is `false` except for IE < 11.
+If set to `true`, the canvas element's height is updated via CSS automatically on window resize to keep the ratio. This is not necessary on modern browsers (as usual, this includes all except IE < 11), as this also can be achieved with CSS by setting `style="width: 100%" height: auto"` on the canvas element. Default is `false` except for IE < 11.
 
 ## Properties
 
 `Tetragon.Rect` **`viewport`** (readonly)
 
-Return the canvas size.
+Returns the canvas size.
 
 `Tetragon.Matrix` **`transform`**
 
@@ -91,4 +91,4 @@ Calls the `draw` callback.
 
 **`clear()`**
 
-Clear canvas.
+Clears canvas.
