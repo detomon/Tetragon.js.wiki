@@ -5,7 +5,7 @@
 These are the default construct options:
 
 ```js
-var canvas = new Tetragonal.Canvas({
+var canvas = new Tetragon.Canvas({
 	element: null,
 	tick: function (dt, info) {},
 	draw: function (ctx, info) {},
