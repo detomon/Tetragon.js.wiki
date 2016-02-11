@@ -31,7 +31,7 @@ The function used to draw on the canvas. The first argument `ctx` is the context
 
 **`framerate `**
 
-The framerate used for the `tick` callback.
+The framerate used for the `tick` callback. If this value is 0, the tick rate is liked to the drawing framerate.
 
 **`autoClear `**
 
