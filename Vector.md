@@ -1,5 +1,7 @@
 > [Wiki](Home) ▸ **Vector**
 
+## Description
+
 The `Vector` class is a container for a 2-component vector with coordinates `x` and `y`.
 
 ## Constructor
