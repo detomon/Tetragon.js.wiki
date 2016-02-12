@@ -1,8 +1,10 @@
 > [Wiki](Home) ▸ **Canvas**
 
-## Construct 
+## Description
 
-These are the default construct options:
+The `Canvas` class is a controller for a `canvas` element and is used to draw using an animation loop. Transformations can be applied thru the `transform` property. It also contains methods for converting coordinates between user space and world space.
+
+## Construct 
 
 ```js
 var canvas = new Tetragon.Canvas({
