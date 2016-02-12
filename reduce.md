@@ -2,11 +2,13 @@
 
 ## Description
 
-`reduce` is a simple function borrowed from Haskells [fold](https://wiki.haskell.org/Fold). It is used to build a return value from a list. The function takes an array `list` as first argument, a starting value `startValue` and a callback, which is used to process the array elements.
+`reduce` is a simple function borrowed from Haskells [fold](https://wiki.haskell.org/Fold). It is used to build a return value from a list. The function takes an array `list` as first argument, a starting value `startValue` and a `callback`, which is used to process the array elements.
 
 ```js
 Tetragon.reduce(list, startValue, callback);
 ```
+
+The callback iterates over the list. For the first element, the first argument is the starting value. For all following elements, the first argument becomes the previous return value of the callback. The seconds argument is the list element itself. If the list is empty, the starting value is returned.
 
 ## Examples
 
