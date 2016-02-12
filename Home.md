@@ -19,8 +19,9 @@ TODO
 - [[EntitySystem]]
 - [[EntityComponent]]
 
-### Point Mass Classes
+### Other Classes
 
+- [[QuadTree]]
 - [[PointMass]]
 - [[Constraint]]
 
