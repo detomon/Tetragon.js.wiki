@@ -25,7 +25,6 @@
 ### Helper Functions
 
 - [[extend]]
-- [[reduce]]
 - [[loadImages]]
 
 ### Examples
