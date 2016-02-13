@@ -1,9 +1,6 @@
 **Tetragon.js** is a small Javascript framework for canvas animations including an entity system.
+
 ## Contents
-
-### Examples
-
-TODO
 
 ### Base Classes
 
@@ -30,3 +27,7 @@ TODO
 - [[extend]]
 - [[reduce]]
 - [[loadImages]]
+
+### Examples
+
+TODO
