@@ -73,7 +73,12 @@ var center = rect.center;
 Checks if a point `point` is inside the rectangle.
 
 ```js
-var rect = new Tetragon.Rect();
+var rect = new Tetragon.Rect(
+	new Tetragon.Vector(7, 8),
+	new Tetragon.Vector(5, 6)
+);
+var contains = rect.containsPoint(new Tetragon.Vector(9, 10));
+// contains == true;
 ```
 
 **`bool containsRect(Rect rect)`**
