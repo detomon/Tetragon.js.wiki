@@ -68,9 +68,9 @@ var center = rect.center;
 
 ## Methods
 
-**`bool containsPoint(Vector point)`**
+**`bool contains(Vector/Rect value)`**
 
-Checks if a point `point` is inside the rectangle.
+Checks if a point or another rectangle is inside the rectangle.
 
 ```js
 var rect = new Tetragon.Rect(
@@ -80,10 +80,6 @@ var rect = new Tetragon.Rect(
 var contains = rect.containsPoint(new Tetragon.Vector(9, 10));
 // contains == true;
 ```
-
-**`bool containsRect(Rect rect)`**
-
-Checks if another rectangle `rect` is completely covered.
 
 ```js
 var rect = new Tetragon.Rect(
@@ -98,22 +94,10 @@ var contains = rect.containsRect(rect2);
 // contains == true;
 ```
 
-**`bool intersectsWithRect(Rect rect)`**
+**`bool intersects(Rect rect)`**
 
 Checks if another rectangle `rect` is intersecting.
 
-```js
-var rect = new Tetragon.Rect(
-	new Tetragon.Vector(7, 8),
-	new Tetragon.Vector(2, 4)
-);
-var rect2 = new Tetragon.Rect(
-	new Tetragon.Vector(-9, 8),
-	new Tetragon.Vector(40, 17)
-);
-var intersects = rect.intersectsWithRect(rect2);
-// intersects == true;
-```
 
 **`extend(Vector/Rect value)`**
 
