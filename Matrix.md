@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Matrix**
+> [Wiki](Home) ▸ Base Classes ▸ **Matrix**
 
 ## Description
 

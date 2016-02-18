@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Rect**
+> [Wiki](Home) ▸ Base Classes ▸ **Rect**
 
 ## Description
 

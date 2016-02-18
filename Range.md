@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Range**
+> [Wiki](Home) ▸ Base Classes ▸ **Range**
 
 ## Description
 

@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Vector**
+> [Wiki](Home) ▸ Base Classes ▸ **Vector**
 
 ## Description
 

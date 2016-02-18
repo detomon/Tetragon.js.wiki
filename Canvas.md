@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **Canvas**
+> [Wiki](Home) ▸ Base Classes ▸ **Canvas**
 
 ## Description
 
@@ -86,6 +86,14 @@ This function returns the "world coordinates" for an offset relative to the canv
 `Tetragon.vector` **`offsetFromWorldPosition(Tetragon.Vector offset)`**
 
 This function returns the offset relative to the canvas element's top left corner from "world coordinates".
+
+**`pushMatrix()`**
+
+Saves current transformation and creates a copy of the `transform` property.
+
+**`popMatrix()`**
+
+Restores the previous saved transformation.
 
 **`redraw()`**
 

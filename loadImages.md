@@ -1,4 +1,4 @@
-> [Wiki](Home) ▸ **loadImages**
+> [Wiki](Home) ▸ Helper Functions ▸ **loadImages**
 
 ## Description
 
@@ -6,9 +6,9 @@
 
 ```js
 var images = {
-	background: 'background.jpg',
-	sprites: 'sprites.png',
-	cursor: 'cursor.png',
+	background: 'img/background.jpg',
+	sprites: 'img/sprites.png',
+	cursor: 'img/cursor.png',
 };
 
 Tetragon.loadImages(images, {
@@ -27,7 +27,7 @@ Tetragon.loadImages(images, {
 
 		// `loadedImages` contains the original keys from `images`
 		// with the corresponding image elements as values
-		// If the image was not loaded the value is undefined
+		// If the image was not loaded the value is `undefined`
 	},
 	load: function (key, image) {
 		// called when an image is sucessfully loaded
@@ -39,7 +39,7 @@ Tetragon.loadImages(images, {
 		// called when an image failed to load
 	
 		// `key` is the key from `images`
-		// `src` is the corresponding value
+		// `src` is the corresponding path
 	},
 })
 ```
