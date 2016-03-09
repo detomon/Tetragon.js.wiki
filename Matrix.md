@@ -6,7 +6,7 @@ The `Matrix` class defines a 3x2 matrix composed of a rotation/scale and transla
 
 ## Constructor
 
-The parameter `values` is optional. The argument order is the same as for the canvas elements [`setTransform`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/setTransform) method. If omitted, the matrix is initialized as identity matrix (`[1, 0, 0, 1, 0, 0]`).
+The parameter `values` is optional. The argument order is the same as for the canvas element's [`setTransform`](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/setTransform) method. If omitted, the matrix is initialized as identity matrix (`[1, 0, 0, 1, 0, 0]`).
 
 ```js
 var matrix = new Tetragon.Matrix([Array values]);
@@ -100,7 +100,7 @@ Sets the transformation of a canvas 2D context.
 var matrix = new Tetragon.Matrix();
 matrix.rotate(-20);
 
-var canvas = document.getElementById('canvas);
+var canvas = document.getElementById('canvas');
 var ctx = canvas.getContext('2d');
 matrix.setContextTransform(ctx);
 ```

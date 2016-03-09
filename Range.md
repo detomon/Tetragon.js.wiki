@@ -9,7 +9,7 @@ The `Range` class specifies a value range beginning at `location` with length `l
 The parameters `location ` and `length ` are optional. If not given, their values default to 0.
 
 ```js
-var range = new Tetragon.Range(location, length);
+var range = new Tetragon.Range([location, length]);
 ```
 
 ## Properties
@@ -57,7 +57,7 @@ var maxPos = rect.maxPos;
 
 **`bool contains(Number/Rect rect)`**
 
-Checks if a point or range is inside the range.
+Checks if a point or range is completely convered by the range.
 
 ```js
 var rect = new Tetragon.Range(9, 17);
@@ -74,7 +74,7 @@ var contains = range.contains(range2);
 
 **`bool intersects(Range range)`**
 
-Checks if another range `range` is intersecting.
+Checks if another `range` is partially intersecting.
 
 ```js
 var range = new Tetragon.Range(9, 17);
@@ -101,7 +101,7 @@ range.extend(new Tetragon.Range(19, 10));
 
 **`Range copy()`**
 
-Creates copy of range.
+Creates a copy of the range.
 
 ```js
 var range = new Tetragon.Range(9, 17);

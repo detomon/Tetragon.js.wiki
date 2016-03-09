@@ -9,14 +9,14 @@ The `Vector` class is a container for a 2-component vector with coordinates `x` 
 The parameters `x` and `y` are optional. If not given, their values default to 0.
 
 ```js
-var vec = new Tetragon.Vector(x, y);
+var vec = new Tetragon.Vector([x, y]);
 ```
 
 ## Properties
 
 **`Number length`**
 
-Get magnitude.
+Gets the magnitude.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -26,7 +26,7 @@ var len = vec.length;
 
 **`Number lengthSquared`**
 
-Get squared magnitude.
+Gets the squared magnitude.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -36,7 +36,7 @@ var len = vec.lengthSquared;
 
 **`Vector negated`**
 
-Get a new vector with negated components.
+Gets a new vector with negated components.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -46,7 +46,7 @@ var vec2 = vec.negated;
 
 **`Number rotation`**
 
-Get rotation in degrees.
+Gets the rotation in degrees relative to the x-axis counterclockwise.
 
 ```js
 var vec = new Tetragon.Vector(-3, 4);
@@ -56,7 +56,7 @@ var a = vec.rotation;
 
 **`Vector integ`**
 
-Get vector with its components rounded down to integer values.
+Gets a vector with its components rounded down to integer values.
 
 ```js
 var vec = new Tetragon.Vector(-3.2, 6.8);
@@ -68,7 +68,7 @@ var vec2 = vec.integ;
 
 **`Vector add(Vector/Number val)`**
 
-Creates a new vector by adding the components of `val` if `val` is a `Vector`, or by adding `val` to each component if `val` is a `Number`.
+Creates a new vector by adding the components of `val` if it is a `Vector`, or by adding `val` to each component if it is a `Number`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -78,7 +78,7 @@ var vec2 = vec.add(new Tetragonal.Vector(6, 7));
 
 **`Vector sub(Vector/Number val)`**
 
-Creates a new vector by subtracting the components of `val` if `val` is a `Vector`, or by subtracting `val` to each component if `val` is a `Number`.
+Creates a new vector by subtracting the components of `val` if it is a `Vector`, or by subtracting `val` to each component if it is a `Number`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -88,7 +88,7 @@ var vec2 = vec.sub(new Tetragonal.Vector(6, 7));
 
 **`Vector mult(Vector/Number  val)`**
 
-Creates a new vector by multiplying component-wise by `val` if `val` is a `Vector`, or by multiplying the components with `val` if `val` is a `Number`.
+Creates a new vector by multiplying component-wise by `val` if it is a `Vector`, or by multiplying each component with `val` if it is a `Number`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -98,7 +98,7 @@ var vec2 = vec.mult(2);
 
 **`Vector div(Vector/Number  val)`**
 
-Creates a new vector by dividing component-wise by `val` if `val` is a `Vector`, or by dividing the components by `val` if `val` is a `Number`.
+Creates a new vector by dividing component-wise by `val` if it is a `Vector`, or by dividing each component by `val` if it is a `Number`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -108,7 +108,7 @@ var vec2 = vec.div(2);
 
 **`Vector normalize([Number magnitude])`**
 
-Creates normalized vector. If `magnitude ` is omitted, the magnitude of the resulting vector is `1` otherwise `magnitude`.
+Creates a normalized vector. If `magnitude ` is omitted, the magnitude of the resulting vector is `1` otherwise `magnitude`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -118,7 +118,7 @@ var vec2 = vec.normalize();
 
 **`Vector dot(Vector vec)`**
 
-Gets dot product of vector and `vec`.
+Gets the dot product of the vector and `vec`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -128,7 +128,7 @@ var dot = vec.dot(new Tetragon.Vector(-2, 5));
 
 **`Vector rotate(Number a)`**
 
-Creates rotated vector by rotating counterclockwise by `a` degrees.
+Creates a rotated vector by rotating it counterclockwise by `a` degrees.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -138,7 +138,7 @@ var vec2 = vec.rotate(60);
 
 **`Vector reflect(Vector wall)`**
 
-Creates resulting vector when reflecting at `wall`, which is a vector pointing away from the wall. It has not to be normalized.
+Creates the resulting vector when reflecting at `wall`, which is a vector pointing away from the wall. `wall` has not to be normalized.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -148,7 +148,7 @@ var vec2 = vec.reflect(new Tetragon.Vector(-2, -1.5));
 
 **`Vector inc(Vector vec)`**
 
-Increment component-wise by `vec`.
+Increment vector component-wise by `vec`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -158,7 +158,7 @@ vec.inc(new Tetragonal.Vector(6, 7));
 
 **`Vector dec(Vector vec)`**
 
-Decrement component-wise by `vec`.
+Decrement vector component-wise by `vec`.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);
@@ -168,7 +168,7 @@ vec.dec(new Tetragonal.Vector(6, 7));
 
 **`Vector copy()`**
 
-Creates copy of vector.
+Creates a copy of the vector.
 
 ```js
 var vec = new Tetragon.Vector(3, 4);

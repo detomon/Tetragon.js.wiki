@@ -9,7 +9,7 @@ The `Rect` class specifies a rectangle with position `pos` and size `size`.
 The parameters `pos` and `size` are optional. If not given, their values default to an empty vector. `pos` and `size` are copied. The behaviour is undefined if `size` has negative values.
 
 ```js
-var rect = new Tetragon.Rect(pos, size);
+var rect = new Tetragon.Rect([pos, size]);
 ```
 
 ## Properties
@@ -42,7 +42,7 @@ var size = rect.size;
 
 **`Vector maxPos`**
 
-The rectangle end. When setting to a new value, this will also move `pos`.
+The rectangle end. When setting to a new value, `pos` will also move.
 
 ```js
 var rect = new Tetragon.Rect(
@@ -55,7 +55,7 @@ var maxPos = rect.maxPos;
 
 **`Vector center`**
 
-The rectangle center. When setting to a new value, this will also move `pos`.
+The rectangle center. When setting to a new value, `pos` will also move.
 
 ```js
 var rect = new Tetragon.Rect(
@@ -70,7 +70,7 @@ var center = rect.center;
 
 **`bool contains(Vector/Rect value)`**
 
-Checks if a point or another rectangle is inside the rectangle.
+Checks if a point or another rectangle is completely convered by the rectangle.
 
 ```js
 var rect = new Tetragon.Rect(
@@ -96,8 +96,7 @@ var contains = rect.containsRect(rect2);
 
 **`bool intersects(Rect rect)`**
 
-Checks if another rectangle `rect` is intersecting.
-
+Checks if another rectangle `rect` is partially intersecting.
 
 **`extend(Vector/Rect value)`**
 
@@ -128,7 +127,7 @@ rect.extend(new Tetragon.Rect(
 
 **`Rect copy()`**
 
-Creates copy of rectangle.
+Creates a copy of the rectangle.
 
 ```js
 var rect = new Tetragon.Rect(
